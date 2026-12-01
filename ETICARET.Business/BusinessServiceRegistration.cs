@@ -18,6 +18,7 @@ namespace ETICARET.Business
             services.AddScoped<IEmailService, SmtpEmailService>();
             services.AddScoped<ICartService, CartManager>();
             services.AddScoped<ICommentService, CommentManager>();
+            services.AddScoped<IOrderService, OrderManager>();
 
             return services;
         }

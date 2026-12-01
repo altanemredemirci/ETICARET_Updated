@@ -26,7 +26,7 @@ namespace ETICARET.DataAccess
             services.AddScoped<ICategoryDal, EfCoreCategoryDal>();
             services.AddScoped<ICartDal, EfCoreCartDal>();
             services.AddScoped<ICommentDal, EfCoreCommentDal>();
-
+            services.AddScoped<IOrderDal, EfCoreOrderDal>();
             return services;
         }
     }
